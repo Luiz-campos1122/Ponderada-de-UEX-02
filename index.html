@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luiz Eduardo — Portfólio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ══ NAVBAR ══════════════════════════════════════════ -->
+  <!-- INTERAÇÃO 2: menu dropdown "Projetos" -->
+  <nav class="navbar">
+    <span class="nav-logo">LE.</span>
+    <ul class="nav-links">
+      <li><a href="#sobre">Sobre</a></li>
+      <li class="dropdown">
+        <!-- botão que abre o dropdown -->
+        <a href="#projetos" class="dropdown-toggle">
+          Projetos <span class="arrow">▾</span>
+        </a>
+        <ul class="dropdown-menu">
+          <li><a href="#pulse">Pulse Control</a></li>
+          <li><a href="#climb">Climb.EXE</a></li>
+        </ul>
+      </li>
+      <li><a href="#formacao">Formação</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </nav>
+
+  <!-- ══ HERO ════════════════════════════════════════════ -->
+  <header class="hero reveal">
+    <p class="hero-label">Portfólio</p>
+    <h1>Luiz Eduardo<br>Assis Campos</h1>
+    <h2 class="hero-sub">Graduando em ADM TECH · Inteli</h2>
+    <div class="hero-tags">
+      <span class="tag">Desenvolvimento Web</span>
+      <span class="tag">Gestão de Projetos</span>
+      <span class="tag">Automação Financeira</span>
+      <span class="tag">Game Dev</span>
+    </div>
+    <a href="#projetos" class="btn-primary">Ver Projetos</a>
+  </header>
+
+  <!-- ══ SOBRE ════════════════════════════════════════════ -->
+  <section id="sobre" class="section reveal">
+    <p class="section-label">01 — Sobre mim</p>
+    <h2 class="section-title">Resumo Profissional</h2>
+    <p class="body-text">
+      Graduando em <strong>ADM TECH</strong> no Inteli (Instituto de Tecnologia e Liderança),
+      com experiência prática no desenvolvimento de soluções digitais voltadas a problemas reais.
+      Atuou no desenvolvimento de um jogo educacional em JavaScript com Phaser.js para a IBM e
+      produz uma aplicação web em Node.js para centralização de dados de uma organização do terceiro setor.
+    </p>
+    <p class="body-text">
+      Possui interesse em <strong>automações na área de finanças</strong> e análise de padrões.
+      Conhecimentos em desenvolvimento de jogos digitais e aplicações web.
+    </p>
+
+    <div class="skills-grid">
+
+      <div class="skill-card">
+        <span class="skill-icon">
+          <img src="assets/icone_dados.svg" alt="Ícone de gráfico de barras">
+        </span>
+        <h3>Dev Web</h3>
+        <p>HTML, CSS, JavaScript, Node.js, PostgreSQL</p>
+      </div>
+
+      <div class="skill-card">
+        <span class="skill-icon">
+          <img src="assets/icone_estrategia.svg" alt="Ícone de alvo">
+        </span>
+        <h3>Game Dev</h3>
+        <p>JavaScript, Phaser.js v3, design de mecânicas</p>
+      </div>
+
+      <div class="skill-card">
+        <span class="skill-icon">
+          <img src="assets/icone_crescimento.svg" alt="Ícone de gráfico de linha">
+        </span>
+        <h3>Finanças & Dados</h3>
+        <p>Análise de padrões, automações, dashboards</p>
+      </div>
+
+      <div class="skill-card">
+        <span class="skill-icon">
+          <img src="assets/icone_lideranca.svg" alt="Ícone de aperto de mão">
+        </span>
+        <h3>Idiomas</h3>
+        <p>Português (nativo) · Inglês (fluente)</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══ PROJETOS ══════════════════════════════════════ -->
+  <section id="projetos" class="section section-alt reveal">
+    <p class="section-label">02 — Projetos Acadêmicos</p>
+    <h2 class="section-title">O que construí</h2>
+
+    <div class="projects-grid">
+
+      <!-- PROJETO 1 -->
+      <!-- INTERAÇÃO 1: hover no card (CSS) -->
+      <div class="project-card" id="pulse">
+        <div class="project-header">
+          <span class="project-icon">
+            <img src="assets/icone_projetos.svg" alt="Ícone de prancheta">
+          </span>
+          <div>
+            <h3 class="project-title">Pulse Control</h3>
+            <p class="project-client">Pulse Mais · Abril 2026 – Atual</p>
+          </div>
+          <span class="badge badge-active">Em andamento</span>
+        </div>
+        <p class="project-desc">
+          Aplicação web para a Pulse Mais, ONG voltada à inserção de jovens de baixa renda
+          no mercado de tecnologia.
+        </p>
+        <!-- INTERAÇÃO 3: accordion — clique revela detalhes -->
+        <button class="accordion-btn" onclick="toggleAccordion('details-pulse')">
+          Ver detalhes <span class="acc-arrow">▾</span>
+        </button>
+        <div class="accordion-body" id="details-pulse">
+          <p>
+            O projeto resolve a <strong>fragmentação de dados</strong> provocada pelo uso de
+            múltiplas planilhas isoladas, substituindo-as por uma plataforma centralizada que
+            estabelece a SSOT (Single Source of Truth) da organização.
+          </p>
+          <div class="tech-row">
+            <span class="tech">HTML</span>
+            <span class="tech">CSS</span>
+            <span class="tech">JavaScript</span>
+            <span class="tech">Node.js</span>
+            <span class="tech">PostgreSQL</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- PROJETO 2 -->
+      <div class="project-card" id="climb">
+        <div class="project-header">
+          <span class="project-icon">
+            <img src="assets/icone_estrategia.svg" alt="Ícone de alvo">
+          </span>
+          <div>
+            <h3 class="project-title">Climb.EXE</h3>
+            <p class="project-client">IBM · Fev 2026 – Abr 2026</p>
+          </div>
+          <span class="badge badge-done">Concluído</span>
+        </div>
+        <p class="project-desc">
+          Jogo educacional 2D do gênero RPG inspirado no curso "AI Literacy" da plataforma
+          IBM SkillsBuild.
+        </p>
+        <button class="accordion-btn" onclick="toggleAccordion('details-climb')">
+          Ver detalhes <span class="acc-arrow">▾</span>
+        </button>
+        <div class="accordion-body" id="details-climb">
+          <p>
+            O projeto resolve a <strong>alta taxa de evasão de até 96%</strong> em cursos online
+            e o baixo engajamento com métodos tradicionais de ensino digital, substituindo-os por
+            um aprendizado gamificado e dinâmico.
+          </p>
+          <div class="tech-row">
+            <span class="tech">JavaScript</span>
+            <span class="tech">HTML</span>
+            <span class="tech">CSS</span>
+            <span class="tech">Phaser.js v3</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══ FORMAÇÃO ══════════════════════════════════════ -->
+  <section id="formacao" class="section reveal">
+    <p class="section-label">03 — Formação Acadêmica</p>
+    <h2 class="section-title">Educação</h2>
+
+    <div class="timeline">
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-period">Janeiro 2026 – Atual</span>
+          <h3>Graduação em ADM TECH</h3>
+          <p class="timeline-place">Instituto de Tecnologia e Liderança (Inteli)</p>
+          <p class="timeline-detail">Bacharelado</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-period">Janeiro 2023 – Dezembro 2025</span>
+          <h3>Ensino Médio</h3>
+          <p class="timeline-place">Colégio Franciscano PIO XII</p>
+          <p class="timeline-detail">Regular</p>
+          <p class="timeline-place" style="margin-top:6px;">Colégio Visconde Porto Seguro — Unidade Morumbi</p>
+          <p class="timeline-detail">Regular</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══ CONTATO ══════════════════════════════════════ -->
+  <section id="contato" class="section section-dark reveal">
+    <p class="section-label light">04 — Contato</p>
+    <h2 class="section-title light">Vamos conversar?</h2>
+    <p class="body-text light">São Paulo – SP</p>
+
+    <div class="contact-links">
+      <a href="mailto:luiz.assis.campos.contato@gmail.com" class="contact-item">
+        <img src="assets/icone_contato.svg" alt="Ícone de envelope" class="contact-icon">
+        luiz.assis.campos.contato@gmail.com
+      </a>
+      <a href="https://www.linkedin.com/in/luiz-eduardo-assis-campos" target="_blank" class="contact-item">
+        <img src="assets/icone_links.svg" alt="Ícone de corrente" class="contact-icon">
+        linkedin.com/in/luiz-eduardo-assis-campos
+      </a>
+    </div>
+
+    <a href="mailto:luiz.assis.campos.contato@gmail.com" class="btn-outline">Enviar mensagem</a>
+  </section>
+
+  <!-- ══ FOOTER ════════════════════════════════════════ -->
+  <footer class="footer">
+    <p>© 2026 Luiz Eduardo Assis Campos · Desenvolvido com HTML, CSS e JavaScript</p>
+  </footer>
+
+  <script src="scripts.js"></script>
+
+</body>
+</html>
